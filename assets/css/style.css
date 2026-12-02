@@ -1,0 +1,148 @@
+:root {
+    --lk-blue: #0b5ed7;
+    --lk-dark-blue: #084298;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #222;
+    background-color: #fff;
+}
+
+/* Navbar luôn cố định, nền trắng đặc không xuyên chữ */
+.navbar-lk {
+    background-color: #ffffff !important;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.1);
+    padding: 12px 0;
+    z-index: 1050;
+}
+
+.navbar-lk .navbar-brand {
+    font-weight: 800;
+    font-size: 1.45rem;
+    color: var(--lk-blue);
+    letter-spacing: -0.5px;
+}
+
+.navbar-lk .nav-link {
+    font-weight: 600;
+    color: #222;
+    padding: 8px 16px !important;
+    transition: color 0.2s;
+}
+
+.navbar-lk .nav-link:hover,
+.navbar-lk .nav-link.active {
+    color: var(--lk-blue);
+}
+
+@media (min-width: 992px) {
+    .navbar-lk .dropdown:hover .dropdown-menu {
+        display: block;
+        margin-top: 0;
+        animation: fadeInDown 0.2s ease;
+    }
+}
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.dropdown-menu {
+    border: 1px solid #e9ecef;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #ffffff;
+}
+
+.dropdown-item {
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-weight: 500;
+}
+
+.dropdown-item:hover {
+    background-color: #eef4ff;
+    color: var(--lk-blue);
+}
+
+/* Khối 1: Banner Trang chủ */
+.hero-banner {
+    background: linear-gradient(135deg, #063996 0%, #0d6efd 100%);
+    color: #fff;
+    padding: 75px 0;
+}
+
+.hero-title {
+    font-size: 3.1rem;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+/* Khối 2: Grid 2x2 */
+.stat-box {
+    border-radius: 16px;
+    padding: 35px 25px;
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.feature-icon-circle {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background-color: var(--lk-blue);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+}
+
+/* Khối 3: Khung viền rõ ràng cho tất cả thẻ dịch vụ */
+.service-card {
+    border: 1.5px solid #cbd5e1;
+    border-radius: 16px;
+    padding: 28px;
+    height: 100%;
+    transition: all 0.25s ease;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--lk-blue);
+    box-shadow: 0 14px 30px rgba(13, 110, 253, 0.14);
+}
+
+.service-card .icon-badge {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: var(--lk-blue);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+}
+
+#scrollTopBtn {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 999;
+    border-radius: 10px;
+}
+
+@media print {
+    .no-print { display: none !important; }
+}
